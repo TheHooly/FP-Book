@@ -33,6 +33,7 @@ test = do
   -- LAW: Interchange
   -- u <*> pure x = pure (_ $ x) <*> u
   log $ show $ (pure negate <*> pure 1) == (pure (_ $ 1) <*> pure negate :: Either Unit Int)
+  
   log ""
 
 

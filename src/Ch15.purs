@@ -36,6 +36,7 @@ test = do
 
   log "-- profunctorMoore"
   log $ show $ runFoldL sizer [ "This", "is", "the", "test" ]
+  
   log "" 
 
 

@@ -30,6 +30,7 @@ test = do
   log $ show $ Just 10 >= Just 10
   log $ show $ Just 99 > Nothing
   log $ show $ Just 99 < Nothing
+  
   log ""
 
 

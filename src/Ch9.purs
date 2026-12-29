@@ -53,6 +53,7 @@ test = do
   log "-- First and Last"
   log $ show $ First Nothing <> First (Just 77)
   log $ show $ Last (Just 1) <> Last (Just 99)
+  
   log ""
 
 

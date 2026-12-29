@@ -33,6 +33,7 @@ test = do
     , occupation: Doctor
     })
   log $ show $ (toCSV person # fromCSV) == Just person
+  
   log ""
 
 
