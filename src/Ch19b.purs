@@ -20,20 +20,20 @@ import Effect.Console (log)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Applicative Parser"
+  log "-- Applicative Parser --"
   log ""
 
-  log "parse char twoChars threeChars"
+  log "-- parse char twoChars threeChars"
   log $ show $ parse' char "ABC"
   log $ show $ parse' twoCharsA "ABC"
   log $ show $ parse' threeCharsA "ABC"
   log ""
 
-  log "parse threeChars too short"
+  log "-- parse threeChars too short"
   log $ show $ parse' threeCharsA "A"
   log ""
 
-  log "parse fromCharArray count"
+  log "-- parse fromCharArray count"
   log $ show $ parse' (fromCharArray <$> (count 3 char)) "xyz"
   log ""
 

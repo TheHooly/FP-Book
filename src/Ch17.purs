@@ -10,16 +10,16 @@ import Data.Bifunctor (class Bifunctor)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 17"
+  log "-- Chapter 17 --"
   log ""
   
-  log "applicativeMaybe"
+  log "-- applicativeMaybe"
   log $ show $ (+) <$> Just 21 <*> Just 21
   log $ show $ (*) <$> pure 2 <*> (pure 21 :: Maybe Int)
   log $ show $ pure (+) <*> Just 17 <*> Just 25
   log ""
 
-  log "applicativeEither"
+  log "-- applicativeEither"
   -- LAW: Associative Composition
   -- (<<<) <$> u <*> v <*> w = u <*> (v <*> w)
   log $ show $ ((<<<) <$> pure identity <*> pure identity <*> pure 1) ==
@@ -34,6 +34,7 @@ test = do
   -- u <*> pure x = pure (_ $ x) <*> u
   log $ show $ (pure negate <*> pure 1) == (pure (_ $ 1) <*> pure negate :: Either Unit Int)
   log ""
+
 
 -- 17.1 applicativeMaybe
 data Maybe a = Nothing | Just a

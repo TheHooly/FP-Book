@@ -10,8 +10,8 @@ import Effect.Console (log)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 19"
-  log "monadMaybe"
+  log "-- Chapter 19 --"
+  log "-- monadMaybe"
   log $ show $ Just (_ * 10) <*> Just 20
   log $ show $ Just (_ * 10) <*> pure 20
   log $ show $ Just 20 >>= pure <<< (_ * 10)

@@ -14,30 +14,31 @@ import Data.String (length)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 15"
+  log "-- Chapter 15 --"
   log ""
   
-  log "runPredicate"
+  log "-- runPredicate"
   log $ show $ runPredicate (Predicate odd) $ 10
   log $ show $ runPredicate (Predicate odd) $ 11
   log ""
 
-  log "contravariantPredicate"
+  log "-- contravariantPredicate"
   log $ show $ runPredicate (cmap (_ + 1) (Predicate odd)) 10
   log $ show $ runPredicate (cmap (_ + 2) (Predicate odd)) 10
   log $ show $ runPredicate ((_ + 1) >$< (Predicate odd)) 10
   log $ show $ runPredicate ((_ + 2) >$< (Predicate odd)) 10
   log ""
 
-  log "runFoldL"
+  log "-- runFoldL"
   log $ show $ runFoldL addr [1, 2, 3]
   log $ show $ runFoldL addr (1.0 : 2.0 : 3.0 : Nil)
   log ""
 
-  log "profunctorMoore"
+  log "-- profunctorMoore"
   log $ show $ runFoldL sizer [ "This", "is", "the", "test" ]
   log "" 
-  
+
+
 even :: Int -> Boolean
 even x = x .&. 1 == 0
 

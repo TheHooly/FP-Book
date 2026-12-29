@@ -13,27 +13,28 @@ import Prelude ((+), (<>), (<<<), discard, negate, class Ord, type (~>), Unit, s
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 11"
+  log "-- Chapter 11 --"
   log ""
   
-  log "fold reverse"
+  log "-- fold reverse"
   log $ show $ reverse $ (10 : 20 : 30 : Nil)
   log ""
 
-  log "fold findMax"
+  log "-- fold findMax"
   log $ show $ findMax (37 : 311 : -1 : 2 : 84 : Nil)
   log $ show $ findMax ("a" : "bbb" : "c" : Nil)
   log ""
 
-  log "fold findMaxNE"
+  log "-- fold findMaxNE"
   log $ show $ findMaxNE (NonEmptyList $ 37 :| (311 : -1 : 2 : 84 : Nil))
   log $ show $ findMaxNE (NonEmptyList $ "a" :| ("bbb" : "c" : Nil))
   log ""
 
-  log "foldable Tree"
+  log "-- foldable Tree"
   log $ show $ sum
     (Node (Node (Leaf 5) (Node (Leaf (-1)) (Leaf 14))) (Leaf 99))
   log ""
+
 
 reverse :: List ~> List
 reverse = foldl (\rl x -> x : rl) Nil

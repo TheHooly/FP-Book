@@ -14,10 +14,10 @@ import Effect.Console (log)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 7b"
+  log "-- Chapter 7 --"
   log ""
   
-  log "toCSV"
+  log "-- toCSV"
   log $ show $ toCSV
     (Person
       { name: FullName "Sue Smith"
@@ -26,7 +26,7 @@ test = do
       }) == CSV "Sue Smith,23,Doctor"
   log ""
 
-  log "fromCSV"
+  log "-- fromCSV"
   let person = (Person 
     { name: FullName "Sue Smith"
     , age: Age 23

@@ -10,41 +10,42 @@ import Prelude (class Show, Unit, show, discard, ($), (*), (/), flip, identity)
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 13"
+  log "-- Chapter 13 --"
   log ""
   
-  log "functorMaybe"
+  log "-- functorMaybe"
   log $ show $ (_ / 2) <$> Just 10
   log $ show $ (_ / 2) <$> Nothing
   log ""
 
-  log "functorEither"
+  log "-- functorEither"
   log $ show $ (_ / 2) <$> (Right 10 :: Either Unit _)
   log $ show $ (_ / 1) <$> Left "Error reason"
   log ""
 
-  log "functorThreeple"
+  log "-- functorThreeple"
   log $ show $ (_ / 2) <$> Threeple 10 20 30
   log ""
 
-  log "bifunctorEither"
+  log "-- bifunctorEither"
   log $ show $ rmap (_ * 2) $ Left "error reason"
   log $ show $ rmap (_ * 2) $ (Right 10 :: Either Unit _)
   log $ show $ lmap toUpper $ (Left "error reason" :: Either _ Unit)
   log $ show $ lmap toUpper $ Right 10
   log ""
 
-  log "bifunctorTuple"
+  log "-- bifunctorTuple"
   log $ show $ rmap (_ * 2) $ Tuple 80 40
   log $ show $ lmap (_ / 2) $ Tuple 80 40
   log $ show $ bimap (_ / 2) (_ * 2) $ Tuple 80 40
   log ""
 
-  log "bifunctorThreeple"
+  log "-- bifunctorThreeple"
   log $ show $ rmap (_ * 2) $ Threeple 99 80 40
   log $ show $ lmap (_ / 2) $ Threeple 99 80 40
   log $ show $ bimap (_ / 2) (_ * 2) $ Threeple 99 80 40
   log ""
+
 
 -- functorMaybe
 data Maybe a = Nothing | Just a

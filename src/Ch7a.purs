@@ -12,10 +12,10 @@ data Maybe a = Nothing | Just a
 test :: Effect Unit
 test = do
   log ""
-  log "-- Chapter 7a"
+  log "-- Chapter 7a --"
   log ""
   
-  log $ "eqMaybe"
+  log $ "-- eqMaybe"
   log $ show $ Just 5 == Just 5
   log $ show $ Just 5 == Just 2
   log $ show $ Just 5 == Nothing
@@ -23,7 +23,7 @@ test = do
   log $ show $ Nothing == (Nothing :: Maybe Unit)
   log $ ""
 
-  log $ "ordMaybe"
+  log $ "-- ordMaybe"
   log $ show $ Just 1 < Just 5
   log $ show $ Just 5 <= Just 5
   log $ show $ Just 5 > Just 10
