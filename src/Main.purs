@@ -12,8 +12,8 @@ import Ch11 as Ch11
 import Ch13 as Ch13
 import Ch15 as Ch15
 import Ch17 as Ch17
-import Parser as Parser
-import Ch19 as Ch19
+import Ch19a as Ch19a
+import Ch19b as Ch19b
 
 main :: Effect Unit
 main = do
@@ -25,5 +25,5 @@ main = do
   Ch13.test
   Ch15.test
   Ch17.test
-  Parser.test
-  Ch19.test
+  Ch19a.test
+  Ch19b.test
