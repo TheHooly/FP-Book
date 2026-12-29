@@ -1,4 +1,4 @@
-module Parser where
+module Ch19b where
 
 import Prelude
 import Control.Alt (class Alt, (<|>))
