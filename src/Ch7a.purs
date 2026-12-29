@@ -11,6 +11,7 @@ data Maybe a = Nothing | Just a
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 7a"
   log ""
   
@@ -30,7 +31,7 @@ test = do
   log $ show $ Just 99 > Nothing
   log $ show $ Just 99 < Nothing
   log ""
-  log ""
+
 
 instance eqMaybe :: Eq a => Eq (Maybe a) where
   eq Nothing Nothing = true

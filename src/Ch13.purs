@@ -9,6 +9,7 @@ import Prelude (class Show, Unit, show, discard, ($), (*), (/), flip, identity)
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 13"
   log ""
   
@@ -43,7 +44,6 @@ test = do
   log $ show $ rmap (_ * 2) $ Threeple 99 80 40
   log $ show $ lmap (_ / 2) $ Threeple 99 80 40
   log $ show $ bimap (_ / 2) (_ * 2) $ Threeple 99 80 40
-  log ""
   log ""
 
 -- functorMaybe

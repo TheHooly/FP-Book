@@ -9,6 +9,7 @@ import Prelude (Unit, (+), (-), (==), (>), (<), (>=), (/=), (<<<), (>>>), negate
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 5"
   log ""
 
@@ -145,7 +146,7 @@ test = do
   log $ show $ unzip (Tuple "a" 1 : Tuple "b" 2 : Tuple "c" 3 : Nil)
   log $ show $ unzip (Nil :: List (Tuple Unit Unit))
   log ""
-  log ""
+
   
 -- 5.4
 flip :: forall a b c. (a -> b -> c) -> b -> a -> c

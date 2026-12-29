@@ -19,6 +19,7 @@ import Effect.Console (log)
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Applicative Parser"
   log ""
 
@@ -41,7 +42,10 @@ test = do
   log $ show $ parse' (count' 3 digit) "abc456"
   log $ show $ parse' (count' 4 letter) "Freddy"
   log $ show $ parse' (count' 10 alphaNum) "a1b2c3d4e5"
-  log $ show $ parse' (count' 10 alphaNum) "######" 
+  log $ show $ parse' (count' 10 alphaNum) "######"
+  
+  log ""
+
 
 type ParserState a = Tuple String a
 class ParserError (e :: Type) where

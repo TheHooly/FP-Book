@@ -13,6 +13,7 @@ import Effect.Console (log)
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 7b"
   log ""
   
@@ -33,7 +34,7 @@ test = do
     })
   log $ show $ (toCSV person # fromCSV) == Just person
   log ""
-  log ""
+
 
 -- 7.20-26 ToCSV
 newtype CSV = CSV String

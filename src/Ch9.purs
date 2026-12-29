@@ -9,6 +9,7 @@ import Prelude (class Eq, class Show, Unit, discard, show, ($), (&&), (==))
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 9"
   log ""
   
@@ -53,8 +54,6 @@ test = do
   log $ show $ First Nothing <> First (Just 77)
   log $ show $ Last (Just 1) <> Last (Just 99)
   log ""
-  log ""
-
 
 class Semigroup a where
   append :: a -> a -> a

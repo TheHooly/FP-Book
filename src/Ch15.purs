@@ -13,6 +13,7 @@ import Data.String (length)
 
 test :: Effect Unit
 test = do
+  log ""
   log "-- Chapter 15"
   log ""
   
@@ -35,8 +36,7 @@ test = do
 
   log "profunctorMoore"
   log $ show $ runFoldL sizer [ "This", "is", "the", "test" ]
-  log ""
-  log ""  
+  log "" 
   
 even :: Int -> Boolean
 even x = x .&. 1 == 0

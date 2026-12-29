@@ -26,6 +26,8 @@ test = do
     y <- Nothing
     pure $ y + 42
 
+  log ""
+
 
 data Maybe a = Nothing | Just a
 derive instance genericMaybe :: Generic (Maybe a) _
